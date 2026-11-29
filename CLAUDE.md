@@ -43,6 +43,8 @@
 
 사용자가 "블로그 글 써줘" 같은 요청을 하면, 코드가 아니라 **글 콘텐츠** 작업이다. 반드시 [BLOG_GUIDE.md](BLOG_GUIDE.md)를 먼저 읽고, 이어서 [blog-references/](blog-references/)의 실제 글들을 참고해 톤앤매너를 맞춘다 — 평어체 '-다', **한 줄에 한 문장(한 줄 = 문단 하나, 빈 줄 = 빈 문단 하나)**, 2~4줄마다 빈 줄, 궁금증을 따라가는 1인칭 서술. 초안은 `drafts/<슬러그>.md`에 둔다.
 
+> **글쓰기·배포 도구는 워크스페이스 루트로 옮겼다(2026-11-29).** 스킬 `write-blog-post`, 초안 줄 나누기 훅(`segment-draft.js`), push 가드 훅은 `~/Work/private/.claude/`에 있다. 배포는 루트의 `/commit-push`·`/push-repo`가 맡는다(옛 `deploy-bumang` 스킬을 합침). 이 도구들을 쓰려면 세션을 루트(`~/Work/private`)에서 연다.
+
 ## 작업 규칙
 
 - 코드/README/커밋은 **한국어**가 기본. 커밋 메시지는 Conventional Commits (`feat:`, `fix:`, `refactor:`, `docs:`, `chore:`).

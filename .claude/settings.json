@@ -3,29 +3,5 @@
     "cpf@camfit-plugins": false,
     "camfit-admin-plugin@camfit-plugins": false,
     "workbook@workbook": false
-  },
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard-bumang-push.js\""
-          }
-        ]
-      }
-    ],
-    "PostToolUse": [
-      {
-        "matcher": "Write|Edit|MultiEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/segment-draft.js\""
-          }
-        ]
-      }
-    ]
   }
 }
