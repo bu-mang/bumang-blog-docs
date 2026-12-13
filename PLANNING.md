@@ -4,6 +4,11 @@
 
 > 이 파일이 이 프로젝트 결정의 **정본**이다. 매니저(`private/memory/`)는 이 파일을 참조해 **종합만** 한다. 프론트/백 실행 세부는 각 하위 repo(`bumang-blog-{front,backend}/CLAUDE.md`)·코드가 정본. 글 작성 톤앤매너는 `BLOG_GUIDE.md`가 별도 정본.
 
+## 2026-12-14 · 레포 이름을 bumang-blog-docs로, 이 레포는 글 원고와 기획 노트만
+- **결정** (유저: "창고로만 쓰고 스킬이나 하네스 등은 워크스페이스 쪽에 몰아줘" → "제 3의 이름으로 하자", 이름은 Claude가 고름): `bumang-blog-ochestrator` → `bumang-blog-docs`. 맥의 폴더 이름은 `bumang-blog` 그대로. 스킬 · 훅 · 설정은 두지 않는다.
+- **이유**: 묶는 일은 11-29부터 워크스페이스가 한다. 여기에는 글과 문서만 남았다.
+- **함정**: 레포 이름으로 `bumang-blog`를 쓰지 않는다. 프론트 레포의 옛 이름이고, 서버의 프론트 폴더가 아직 그 주소로 받는다(깃허브가 `bumang-blog-front`로 넘겨 줌). 다른 레포가 그 이름을 쓰면 배포가 엉뚱한 코드를 받는다.
+
 ## 2026-12-13 · 운영 DB를 PostgreSQL 15 → 19로, SoB와 같은 서버를 쓴다
 - **계기**: SoB(`sources-of-bumang`)가 블로그의 PostgreSQL을 같이 쓰기로 했고, SoB는 19다(유저: "그냥 블로그도 올려도 되지 않아?").
 - **한 것**: `bumang-blog-backend/db/upgrade-pg19.sh`로 덤프 · 복원. API가 멈춘 시간 약 20초, 표 · 시퀀스 26줄 모두 같음.
